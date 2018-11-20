@@ -7,4 +7,4 @@ Welcome to the ListeningrainBlog wiki!
 
 ## 关于作者
 
-呃呃，此处省略一万六千字，刚毕业的Java后端开发，坐标深圳。
+呃呃，此处省略一万六千字，刚毕业的Java后端开发，坐标深圳，正在努力挣扎学习中。
