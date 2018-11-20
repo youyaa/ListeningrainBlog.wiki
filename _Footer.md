@@ -1,1 +1,1 @@
-如果您在安装或使用过程中遇到无法解决的问题可以多看几遍文档、视频或者发邮件到 listeningrain.cn@gmail.com
+如果您在安装或使用过程中遇到无法解决的问题可以多看几遍文档，或者发邮件到 listeningrain.cn@gmail.com
